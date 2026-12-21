@@ -46,16 +46,11 @@ npm run build
 npm run preview
 ```
 
-## Деплой на Vercel
+## Выпуск
 
-1. Импортируйте репозиторий в Vercel через **Add New → Project**.
-2. Выберите Framework Preset: **Vite**.
-3. Build Command: `npm run build`.
-4. Output Directory: `dist`.
-5. При наличии рабочего обработчика заявок добавьте `VITE_FORM_ENDPOINT` в Environment Variables.
-6. Нажмите **Deploy**.
+Порядок выпуска описан в [манифесте проекта](docs/collaboration-manifest.md). Сайт размещён на Timeweb. Для кандидатной сборки выполните `npm ci` и `npm run build`; результат находится в `dist/`. Если форме нужен внешний обработчик, задайте публичный HTTPS-адрес в `VITE_FORM_ENDPOINT` до сборки.
 
-Файл `vercel.json` сохраняет SPA rewrite на `index.html`.
+В `vercel.json` сохранён перечень переадресаций `/go/*` и правил маршрутизации. Это справочник для сверки конфигурации Timeweb, а не инструкция по выпуску. Не удаляйте правила без подтверждения их эквивалента на новом хостинге.
 
 ## Контент и конфигурация
 
